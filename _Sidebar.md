@@ -1,6 +1,11 @@
 ## About
-* [[Home]]
-
+- [[Home]]
 ## API
-* [[Generators]]
-* [[Levels]]
+- [Generators](#api)
+  - [[OverWorld]]
+  - [[Hell]]
+  - [[End]]
+- [[Levels]]
+  - [[New Level]]
+  - [[Del Level]]
+  - [[Get Level]]
